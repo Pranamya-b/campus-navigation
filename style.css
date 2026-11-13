@@ -1,0 +1,132 @@
+/* ==========================================================================
+   1. GLOBAL SYSTEM RESETS (Safe for all pages)
+   ========================================================================== */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #202124;
+}
+
+/* ==========================================================================
+   2. HOMEPAGE & LIST PAGES (index.html / explore.html)
+   ========================================================================== */
+/* When a page stands alone without a map, let it take standard fluid width */
+.page {
+    max-width: 600px;       /* Centers the content nicely on large screens */
+    margin: 0 auto;         /* Horizontally centers it on the monitor */
+    padding: 40px 25px;
+    background: #ffffff;
+    min-height: 100vh;
+    box-sizing: border-box;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+/* ==========================================================================
+   3. 🚀 THE MAP SCREEN INTERFACE DASHBOARD WRAPPER (route.html / map.html)
+   ========================================================================== */
+/* Apply this class to your body tag ONLY on pages that combine a sidebar + map */
+.dashboard-view {
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+}
+
+/* Turns the sidebar into a true floating side-drawer overlay panels panels */
+.dashboard-view .page, 
+.dashboard-view #sidebar {
+    width: 360px;
+    height: 100vh;
+    min-height: 100vh;
+    margin: 0;              /* Removes the centering rules from dashboard split screens */
+    flex-shrink: 0;
+    box-shadow: 3px 0 15px rgba(0,0,0,0.1);
+}
+
+/* The interactive full window Leaflet map container layer canvas */
+#map {
+    flex-grow: 1;
+    height: 100vh;
+    background-color: #e8eaed;
+}
+
+/* ==========================================================================
+   4. COMPONENT FORMATTING RULES (Buttons, Typography & Select Links)
+   ========================================================================== */
+.back {
+    text-decoration: none;
+    color: #1a73e8;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 0 0 12px 0;
+}
+
+.note {
+    color: #5f6368;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.search, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 6px;
+    border: 1px solid #dadce0;
+    font-size: 15px;
+    background-color: #f8f9fa;
+    box-sizing: border-box;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 6px;
+    border: none;
+    background: #1a73e8;
+    color: #ffffff !important;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(26,115,232,0.25);
+    transition: background 0.2s, transform 0.1s;
+    box-sizing: border-box;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    margin-top: 15px;
+}
+.btn:hover { background: #155cb4; }
+.btn:active { transform: scale(0.98); }
+
+/* ==========================================================================
+   5. 📱 MOBILE RESPONSIVE ADAPTATIONS
+   ========================================================================== */
+@media (max-width: 768px) {
+    .dashboard-view {
+        flex-direction: column;
+    }
+    .dashboard-view .page, 
+    .dashboard-view #sidebar {
+        width: 100%;
+        height: 45vh;
+    }
+    #map {
+        width: 100%;
+        height: 55vh;
+    }
+    .page {
+        width: 100%;
+        max-width: 100%;
+    }
+}
