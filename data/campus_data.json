@@ -1,0 +1,20 @@
+{
+ 
+  "buildings": [
+    { "id": "A", "type": "building", "name": "Building 1 ", "entranceNote": "Sample: main entrance faces the parking area", "entranceLat": null, "entranceLng": null, "verified": false },
+    { "id": "B", "type": "building", "name": "Building 2", "entranceNote": "Sample: entrance is next to the library", "entranceLat": null, "entranceLng": null, "verified": false },
+    { "id": "C", "type": "building", "name": "Building 3 ", "entranceNote": "Sample: entrance is on the east side", "entranceLat": null, "entranceLng": null, "verified": false },
+    { "id": "CANTEEN", "type": "canteen", "name": "Canteen", "entranceNote": "Sample: open area behind Building 3", "entranceLat": null, "entranceLng": null, "hours": "Sample hours: 9:00 AM - 5:00 PM", "verified": false }
+  ],
+  "rooms": [
+    { "id": "A101", "buildingId": "A", "name": "Room A101", "roomNumber": "A101", "floorLabel": "Ground Floor", "department": "Computer Science", "instructions": "Sample: enter and turn left, second door on the right", "verified": false },
+    { "id": "A205", "buildingId": "A", "name": "HOD Office", "roomNumber": "A205", "floorLabel": "First Floor", "department": "Computer Science", "instructions": "Sample: take the stairs up, office is at the end of the corridor", "verified": false },
+    { "id": "B101", "buildingId": "B", "name": "Room B101", "roomNumber": "B101", "floorLabel": "Ground Floor", "department": "Electronics", "instructions": "Sample: straight ahead from the entrance", "verified": false },
+    { "id": "C301", "buildingId": "C", "name": "Computer Lab 1", "roomNumber": "C301", "floorLabel": "Second Floor", "department": "Computer Science", "instructions": "Sample: take the stairs to the second floor, first door on the left", "verified": false }
+  ],
+  "staff": [
+    { "id": "S1", "name": "Prof. A. Sample (Sample)", "designation": "Head of Department", "department": "Computer Science", "roomId": "A205", "verified": false },
+    { "id": "S2", "name": "Prof. B. Sample (Sample)", "designation": "Assistant Professor", "department": "Electronics", "roomId": "B101", "verified": false },
+    { "id": "S3", "name": "Prof. C. Sample (Sample)", "designation": "Lab Instructor", "department": "Computer Science", "roomId": "C301", "verified": false }
+  ]
+}
