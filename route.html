@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Route</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-view">
+  <!-- Left Side Interface Drawer Panel -->
+  <main class="page">
+    <a class="back" href="map.html">&larr; Back</a>
+    <h1>Campus Route</h1>
+    <p class="note">Demo: sample points and distances. Replace with real campus data.</p>
+
+    <label>From
+      <select id="startNode" class="search"></select>
+    </label>
+    <label>To
+      <select id="endNode" class="search"></select>
+    </label>
+    <button class="btn small" onclick="calculateAndDrawRoute()">Show Route</button>
+    <button onclick="startLiveNavigation()">
+    Start Navigation
+</button>
+
+<button onclick="stopLiveNavigation()">
+    Stop Navigation
+</button>
+  </main>
+
+  <!-- 🚀 live fullscreen map panel canvas layer placed cleanly outside sidebar layout container -->
+  <div id="map"></div>
+  <!-- Leaflet map graphics engines logic scripts linking dependencies -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="route.js"></script>
+</body>
+</html>
