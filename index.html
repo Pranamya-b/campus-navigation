@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Navigation Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Custom style overrides to turn this index home page into a premium hub dashboard grid */
+    .hub-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-top: 60px;
+    }
+    .grid-menu {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+        width: 100%;
+        max-width: 550px;
+        margin-top: 40px;
+    }
+    .hub-card {
+        background: #ffffff;
+        border: 1px solid #e0e0e0;
+        border-radius: 12px;
+        padding: 25px 20px;
+        text-decoration: none;
+        color: #202124;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .hub-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        border-color: #1a73e8;
+    }
+    .hub-icon {
+        font-size: 36px;
+        margin-bottom: 12px;
+    }
+    .hub-title {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 6px;
+        color: #1a73e8;
+    }
+    .hub-desc {
+        font-size: 13px;
+        color: #5f6368;
+        line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="page hub-container">
+    <h1 style="font-size: 32px; color: #202124; margin-bottom: 8px;">VCET Campus Navigation</h1>
+    <p style="color: #5f6368; font-size: 15px; margin: 0; max-width: 450px;">
+        Welcome to your smart campus assistant. Select an interface module below to explore landmarks or real-time walking routes.
+    </p>
+
+    <!-- Clean, styled dashboard layout panel cards selection layout grid matrix -->
+    <div class="grid-menu">
+      
+      <!-- Card Link 1: Explore landmarks screen layout link page -->
+      <a href="explore.html" class="hub-card">
+        <div class="hub-icon">🔍</div>
+        <div class="hub-title">Explore Campus</div>
+        <div class="hub-desc">Search academic blocks, locate labs, and browse faculty areas.</div>
+      </a>
+
+      <!-- Card Link 2: Interactive live routing engine screen page dashboard link -->
+      <a href="route.html" class="hub-card">
+        <div class="hub-icon">📍</div>
+        <div class="hub-title">Find Walk Route</div>
+        <div class="hub-desc">Calculate the shortest walking routes using Dijkstra's algorithm.</div>
+      </a>
+
+    </div>
+  </main>
+
+</body>
+</html>
