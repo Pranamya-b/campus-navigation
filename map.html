@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Map</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-views">
+  <main class="page">
+    <a class="back" href="explore.html">&larr; Back</a>
+    <h1>Map</h1>
+<button class="btn" style="margin-bottom:20px; color:#ffffff; background-color:#1a73e8; border:none; padding:12px; font-weight:bold; cursor:pointer;" onclick="window.location.href='route.html';">
+    📍 Navigate Campus
+</button>
+
+    <div class="map-box">
+      <svg viewBox="0 0 600 400" class="campus-map" role="img"
+           aria-label="Sample campus diagram, not to scale">
+        <rect x="0" y="0" width="600" height="400" fill="#EAF2FF" stroke="#D5E1F2"/>
+
+        <rect x="60" y="70" width="170" height="110" rx="8" fill="#0D2B5E"/>
+        <text x="145" y="130" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="bold">Building 1 (A)</text>
+
+        <rect x="370" y="70" width="170" height="110" rx="8" fill="#0D2B5E"/>
+        <text x="455" y="130" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="bold">Building 2 (B)</text>
+
+        <rect x="215" y="240" width="170" height="110" rx="8" fill="#0D2B5E"/>
+        <text x="300" y="300" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="bold">Building 3 (C)</text>
+
+        <rect x="440" y="260" width="120" height="70" rx="8" fill="#C25E00"/>
+        <text x="500" y="302" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="bold">Canteen</text>
+
+        <text x="300" y="30" text-anchor="middle" fill="#455A7A" font-size="14">SAMPLE LAYOUT - NOT TO SCALE</text>
+      </svg>
+    </div>
+
+    <p>This is a saved diagram. It is not a live map and does not show routes.</p>
+    <p>Use <a href="explore.html">Explore Campus</a> to find a room and its entrance.</p>
+  </main>
+  <div id="map"></div>
+  <script src="https://unpkg.com"></script>
+</body>
+</html>
