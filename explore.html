@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Campus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="index.html">&larr; Back</a>
+    <h1>Explore Campus</h1>
+    <p id="data-status" class="note"></p>
+    <a class="btn small" href="map.html">View Campus Map</a>
+
+    <input id="search-field" class="search" type="text" autocomplete="off"
+           placeholder="Search room, building, department, or professor">
+
+    <h2 id="results-heading">Places</h2>
+    <div id="results"></div>
+    <p id="message"></p>
+  </main>
+  <div id="map"></div>
+  <script src="https://unpkg.com"></script>
+  <script src="script.js"></script>
+</body>
+</html>
