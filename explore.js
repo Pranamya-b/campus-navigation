@@ -53,9 +53,10 @@ function renderResults(query = "") {
   for (const building of campusData.buildings || []) {
     if ((activeFilter === "all" || activeFilter === "building") &&
         (!normalizedQuery || searchableText(building).includes(normalizedQuery))) {
-      const photo = building.id === "CANTEEN"
-        ? "assets/canteen.jpg"
-        : `assets/building-${building.id === "A" ? "1" : building.id === "B" ? "2" : "3"}.jpg`;
+      const photo = building.image
+        || (building.id === "CANTEEN"
+          ? "assets/canteen.jpg"
+          : `assets/building-${building.id === "A" ? "1.jpeg" : building.id === "B" ? "2.jpeg" : "3.png"}`);
       cards.push(renderCard(building.name, [
         ["Building ID", building.id],
         ["Entrance", building.entranceNote],
@@ -87,7 +88,7 @@ function renderResults(query = "") {
         ["Department", staffMember.department],
         ["Room", staffMember.roomId],
         ["Status", staffMember.verified ? "Verified" : "Sample / unverified"]
-      ], "Staff"));
+      ], "Staff", staffMember.image || "assets/staff.jpg"));
     }
   }
 

@@ -187,9 +187,10 @@ body:has(.explore-page) {
 .campus-hero {
     min-height: 220px;
     position: relative;
-    background-image: url("assets/building-4.jpg");
+    background-image: url("assets/vivekananda-campus.jpeg");
     background-size: cover;
-    background-position: center;
+    background-position: center 58%;
+    background-repeat: no-repeat;
 }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,20,50,.92), rgba(7,20,50,.68) 48%, rgba(7,20,50,.18)); }
 .hero-content { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; padding: 42px 5% 28px; color: #fff; }
@@ -222,7 +223,7 @@ body:has(.explore-page) {
 .results-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .campus-card { min-width: 0; overflow: hidden; border-radius: 9px; background: #12224b; border: 1px solid rgba(154,180,221,.09); box-shadow: 0 10px 24px rgba(3,10,31,.16); transition: transform .2s, box-shadow .2s; }
 .campus-card:hover { transform: translateY(-4px); box-shadow: 0 16px 28px rgba(3,10,31,.28); }
-.campus-card-image { height: 118px; position: relative; background-size: cover; background-position: center; }
+.campus-card-image { height: 118px; position: relative; background-size: contain; background-position: center; background-repeat: no-repeat; background-color: #09143a; }
 .campus-card-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 42%, rgba(6,14,38,.58)); }
 .campus-card-image span { position: absolute; z-index: 1; left: 10px; bottom: 8px; padding: 4px 7px; border-radius: 4px; background: rgba(7,20,50,.78); color: #fff; font-size: 9px; text-transform: uppercase; }
 .campus-card-body { min-height: 118px; padding: 12px; box-sizing: border-box; }
@@ -269,7 +270,7 @@ body:has(.explore-page) {
     margin-bottom: 20px;
     padding: 24px 30px;
     border-radius: 10px;
-    background: linear-gradient(110deg, rgba(7,20,50,.96), rgba(13,42,82,.78)), url("assets/building-4.jpg") center 48% / cover;
+    background: linear-gradient(110deg, rgba(7,20,50,.96), rgba(13,42,82,.78)), url("assets/vivekananda-campus.jpeg") center / contain no-repeat #09143a;
     color: #fff;
     box-sizing: border-box;
 }

@@ -1,10 +1,10 @@
 {
  
   "buildings": [
-    { "id": "A", "type": "building", "name": "Building 1 ", "entranceNote": "Sample: main entrance faces the parking area", "entranceLat": null, "entranceLng": null, "verified": false },
-    { "id": "B", "type": "building", "name": "Building 2", "entranceNote": "Sample: entrance is next to the library", "entranceLat": null, "entranceLng": null, "verified": false },
-    { "id": "C", "type": "building", "name": "Building 3 ", "entranceNote": "Sample: entrance is on the east side", "entranceLat": null, "entranceLng": null, "verified": false },
-    { "id": "CANTEEN", "type": "canteen", "name": "Canteen", "entranceNote": "Sample: open area behind Building 3", "entranceLat": null, "entranceLng": null, "hours": "Sample hours: 9:00 AM - 5:00 PM", "verified": false }
+    { "id": "A", "type": "building", "name": "Building 1", "image": "assets/building-1.jpeg", "entranceNote": "Building 1 entrance", "entranceLat": null, "entranceLng": null, "verified": false },
+    { "id": "B", "type": "building", "name": "Building 2", "image": "assets/building-2.jpeg", "entranceNote": "Building 2 entrance", "entranceLat": null, "entranceLng": null, "verified": false },
+    { "id": "C", "type": "building", "name": "Building 3", "image": "assets/building-3.png", "entranceNote": "Building 3 entrance", "entranceLat": null, "entranceLng": null, "verified": false },
+    { "id": "CANTEEN", "type": "canteen", "name": "Canteen", "image": "assets/canteen.jpg", "entranceNote": "Sample: open area behind Building 3", "entranceLat": null, "entranceLng": null, "hours": "Sample hours: 9:00 AM - 5:00 PM", "verified": false }
   ],
   "rooms": [
     { "id": "A101", "buildingId": "A", "name": "Room A101", "roomNumber": "A101", "floorLabel": "Ground Floor", "department": "Computer Science", "instructions": "Sample: enter and turn left, second door on the right", "verified": false },
@@ -13,8 +13,8 @@
     { "id": "C301", "buildingId": "C", "name": "Computer Lab 1", "roomNumber": "C301", "floorLabel": "Second Floor", "department": "Computer Science", "instructions": "Sample: take the stairs to the second floor, first door on the left", "verified": false }
   ],
   "staff": [
-    { "id": "S1", "name": "Prof. A. Sample (Sample)", "designation": "Head of Department", "department": "Computer Science", "roomId": "A205", "verified": false },
-    { "id": "S2", "name": "Prof. B. Sample (Sample)", "designation": "Assistant Professor", "department": "Electronics", "roomId": "B101", "verified": false },
-    { "id": "S3", "name": "Prof. C. Sample (Sample)", "designation": "Lab Instructor", "department": "Computer Science", "roomId": "C301", "verified": false }
+    { "id": "S1", "name": "Prof. A. Sample (Sample)", "image": "assets/staff.jpg", "designation": "Head of Department", "department": "Computer Science", "roomId": "A205", "verified": false },
+    { "id": "S2", "name": "Prof. B. Sample (Sample)", "image": "assets/staff.jpg", "designation": "Assistant Professor", "department": "Electronics", "roomId": "B101", "verified": false },
+    { "id": "S3", "name": "Prof. C. Sample (Sample)", "image": "assets/staff.jpg", "designation": "Lab Instructor", "department": "Computer Science", "roomId": "C301", "verified": false }
   ]
 }
