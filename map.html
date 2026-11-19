@@ -3,18 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Campus Map</title>
+  <title>Offline Campus Map | CampusGuide</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="dashboard-views">
-  <main class="page">
-    <a class="back" href="explore.html">&larr; Back</a>
-    <h1>Map</h1>
-<button class="btn" style="margin-bottom:20px; color:#ffffff; background-color:#1a73e8; border:none; padding:12px; font-weight:bold; cursor:pointer;" onclick="window.location.href='route.html';">
-    📍 Navigate Campus
-</button>
-
-    <div class="map-box">
+<body class="campus-subpage">
+  <header class="campus-header">
+    <a class="brand" href="explore.html" aria-label="Campus Guide home">
+      <span class="brand-mark">CG</span><span>CampusGuide</span>
+    </a>
+    <nav class="campus-nav" aria-label="Main navigation">
+      <a href="explore.html">Categories</a>
+      <a class="active" href="map.html">Offline Map</a>
+    </nav>
+  </header>
+  <main class="campus-subpage-main">
+    <section class="subpage-hero">
+      <div>
+        <p class="subpage-eyebrow">CampusGuide · Offline reference</p>
+        <h1>Campus Map</h1>
+        <p>Browse the saved campus layout without loading the interactive map.</p>
+      </div>
+      <a class="campus-action secondary" href="explore.html">← Back to Explore</a>
+    </section>
+    <section class="offline-map-panel">
+      <div class="panel-heading">
+        <div><h2>Campus layout</h2><p>Diagram for orientation · Not to scale</p></div>
+        <span class="offline-badge"><span></span> Available offline</span>
+      </div>
+      <div class="map-box">
       <svg viewBox="0 0 600 400" class="campus-map" role="img"
            aria-label="Sample campus diagram, not to scale">
         <rect x="0" y="0" width="600" height="400" fill="#EAF2FF" stroke="#D5E1F2"/>
@@ -33,12 +49,12 @@
 
         <text x="300" y="30" text-anchor="middle" fill="#455A7A" font-size="14">SAMPLE LAYOUT - NOT TO SCALE</text>
       </svg>
-    </div>
-
-    <p>This is a saved diagram. It is not a live map and does not show routes.</p>
-    <p>Use <a href="explore.html">Explore Campus</a> to find a room and its entrance.</p>
+      </div>
+      <div class="map-legend">
+        <span><i class="legend-building"></i> Academic building</span>
+        <span><i class="legend-canteen"></i> Canteen</span>
+      </div>
+    </section>
   </main>
-  <div id="map"></div>
-  <script src="https://unpkg.com"></script>
 </body>
 </html>

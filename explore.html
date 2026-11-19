@@ -7,21 +7,59 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="page">
-    <a class="back" href="index.html">&larr; Back</a>
-    <h1>Explore Campus</h1>
-    <p id="data-status" class="note"></p>
-    <a class="btn small" href="map.html">View Campus Map</a>
+  <header class="campus-header">
+    <a class="brand" href="explore.html" aria-label="Campus Guide home">
+      <span class="brand-mark">CG</span>
+      <span>CampusGuide</span>
+    </a>
+    <nav class="campus-nav" aria-label="Main navigation">
+      <a class="active" href="#directory">Categories</a>
+      <a href="#about-campus">About</a>
+      <a href="map.html">Offline Map</a>
+      <a href="route.html">Find Walk</a>
+    </nav>
+  </header>
 
-    <input id="search-field" class="search" type="text" autocomplete="off"
-           placeholder="Search room, building, department, or professor">
+  <main class="explore-page">
+    <section class="campus-hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1><span class="hero-icon">▦</span> Academic Buildings</h1>
+        <p id="about-campus" class="hero-description">Explore campus buildings, rooms, departments and faculty areas from one place.</p>
+        <div class="hero-actions">
+          <a class="campus-action primary" href="route.html">Find Walk <span aria-hidden="true">→</span></a>
+          <a class="campus-action secondary" href="map.html">Offline Map <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="building-count">0+</strong><span>Buildings</span></div>
+          <div><strong id="room-count">0+</strong><span>Rooms</span></div>
+          <div><strong id="staff-count">0+</strong><span>Faculty</span></div>
+        </div>
+      </div>
+    </section>
 
-    <h2 id="results-heading">Places</h2>
-    <div id="results"></div>
-    <p id="message"></p>
+    <section id="directory" class="directory-panel">
+      <div class="directory-tools">
+        <label class="search-box" for="search-field">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-field" type="search" autocomplete="off"
+                 placeholder="Search locations">
+        </label>
+        <button class="filter-button" type="button" aria-label="Filter results">≡</button>
+        <div class="filter-pills" aria-label="Filter campus entries">
+          <button class="filter-pill active" type="button" data-filter="all">All</button>
+          <button class="filter-pill" type="button" data-filter="building">Buildings</button>
+          <button class="filter-pill" type="button" data-filter="room">Rooms</button>
+          <button class="filter-pill" type="button" data-filter="staff">Faculty</button>
+        </div>
+      </div>
+
+      <p id="data-status" class="data-status"></p>
+      <h2 id="results-heading" class="sr-only">Places</h2>
+      <div id="results" class="results-grid"></div>
+      <p id="message" class="empty-message"></p>
+    </section>
   </main>
-  <div id="map"></div>
-  <script src="https://unpkg.com"></script>
-  <script src="script.js"></script>
+  <script src="explore.js"></script>
 </body>
 </html>

@@ -3,36 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Campus Route</title>
+  <title>Find a Walk | CampusGuide</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="dashboard-view">
-  <!-- Left Side Interface Drawer Panel -->
-  <main class="page">
-    <a class="back" href="map.html">&larr; Back</a>
-    <h1>Campus Route</h1>
-    <p class="note">Demo: sample points and distances. Replace with real campus data.</p>
-
-    <label>From
-      <select id="startNode" class="search"></select>
-    </label>
-    <label>To
-      <select id="endNode" class="search"></select>
-    </label>
-    <button class="btn small" onclick="calculateAndDrawRoute()">Show Route</button>
-    <button onclick="startLiveNavigation()">
-    Start Navigation
-</button>
-
-<button onclick="stopLiveNavigation()">
-    Stop Navigation
-</button>
+<body class="route-page">
+  <header class="campus-header">
+    <a class="brand" href="explore.html" aria-label="Campus Guide home">
+      <span class="brand-mark">CG</span><span>CampusGuide</span>
+    </a>
+    <nav class="campus-nav" aria-label="Main navigation">
+      <a href="explore.html">Categories</a>
+      <a class="active" href="route.html">Find Walk</a>
+    </nav>
+  </header>
+  <main class="route-workspace">
+    <section class="route-controls">
+      <a class="route-back" href="explore.html">← Back to Explore</a>
+      <p class="subpage-eyebrow">CampusGuide · Interactive map</p>
+      <h1>Find a Walk</h1>
+      <p class="route-intro">Choose your starting point and destination to plan your campus walk.</p>
+      <label class="route-label" for="startNode">From
+        <select id="startNode" class="search"></select>
+      </label>
+      <label class="route-label" for="endNode">To
+        <select id="endNode" class="search"></select>
+      </label>
+      <button class="campus-action primary route-action" onclick="calculateAndDrawRoute()">Show Route <span aria-hidden="true">→</span></button>
+      <div class="navigation-actions">
+        <button class="campus-action secondary" onclick="startLiveNavigation()">Start Navigation</button>
+        <button class="campus-action stop-action" onclick="stopLiveNavigation()">Stop</button>
+      </div>
+    </section>
+    <div id="map" aria-label="Interactive campus map"></div>
   </main>
-
-  <!-- 🚀 live fullscreen map panel canvas layer placed cleanly outside sidebar layout container -->
-  <div id="map"></div>
-  <!-- Leaflet map graphics engines logic scripts linking dependencies -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="route.js"></script>
 </body>
