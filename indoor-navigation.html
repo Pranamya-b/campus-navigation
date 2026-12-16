@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indoor Navigation | CampusGuide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="indoor-navigation-page">
+  <header class="campus-header">
+    <a class="brand" href="explore.html" aria-label="Campus Guide home">
+      <span class="brand-mark">CG</span><span>CampusGuide</span>
+    </a>
+    <nav class="campus-nav" aria-label="Main navigation">
+      <a href="explore.html">Explore</a>
+      <a href="map.html">Campus Layout</a>
+      <a class="active" href="indoor-navigation.html">Indoor Navigation</a>
+    </nav>
+  </header>
+
+  <main class="indoor-main">
+    <section class="indoor-hero">
+      <div>
+        <p class="subpage-eyebrow">CampusGuide · VCET Indoor Maps</p>
+        <h1>Indoor Navigation</h1>
+        <p>Choose a starting point and destination on any mapped floor, or ask the assistant. Floor changes use mapped lifts and stairs.</p>
+      </div>
+      <a class="campus-action secondary" href="explore.html">← Back to Explore</a>
+    </section>
+
+    <div class="indoor-workspace">
+      <section class="indoor-controls" aria-labelledby="indoor-route-title">
+        <p class="subpage-eyebrow">Route planner</p>
+        <h2 id="indoor-route-title">Find an Indoor Route</h2>
+        <p class="indoor-intro">The shortest route is estimated from the plan drawing. The plan has no real-world scale, and accessibility details are unverified.</p>
+        <label class="indoor-label" for="indoor-start-search">Starting location</label>
+        <input id="indoor-start-search" class="indoor-select" type="search"
+               autocomplete="off" placeholder="Type or choose a starting location"
+               role="combobox" aria-autocomplete="list" aria-expanded="false"
+               aria-controls="indoor-start-suggestions">
+        <ul id="indoor-start-suggestions" class="indoor-location-suggestions"
+            role="listbox" aria-label="Matching starting locations" hidden></ul>
+        <p id="indoor-start-search-status" class="indoor-search-hint" role="status" aria-live="polite">
+          Type or select a starting location in this field.
+        </p>
+        <select id="indoor-start" hidden aria-hidden="true" tabindex="-1"></select>
+        <label class="indoor-label" for="indoor-destination-search">Destination</label>
+        <input id="indoor-destination-search" class="indoor-select" type="search"
+               autocomplete="off" placeholder="Type or choose a destination"
+               role="combobox" aria-autocomplete="list" aria-expanded="false"
+               aria-controls="indoor-destination-suggestions">
+        <ul id="indoor-destination-suggestions" class="indoor-location-suggestions"
+            role="listbox" aria-label="Matching destinations" hidden></ul>
+        <p id="indoor-destination-search-status" class="indoor-search-hint" role="status" aria-live="polite">
+          Type or select a destination in this field.
+        </p>
+        <select id="indoor-destination" hidden aria-hidden="true" tabindex="-1"></select>
+        <button id="find-indoor-route" class="campus-action primary indoor-route-button" type="button">Find Route</button>
+        <div class="route-animation-controls" role="group" aria-label="Route animation controls">
+          <button id="pause-indoor-route" class="campus-action secondary" type="button" disabled>Pause</button>
+          <button id="resume-indoor-route" class="campus-action secondary" type="button" disabled>Resume</button>
+          <button id="restart-indoor-route" class="campus-action secondary" type="button" disabled>Restart Animation</button>
+          <button id="clear-indoor-route" class="campus-action secondary" type="button" disabled>Clear Route</button>
+        </div>
+        <p id="indoor-animation-status" class="indoor-animation-status" role="status" aria-live="polite"></p>
+        <div id="indoor-route-result" class="indoor-route-result" role="status" aria-live="polite"></div>
+        <aside class="ai-assistant" aria-label="Indoor direction assistant">
+          <button id="assistant-toggle" class="assistant-toggle" type="button"
+                  aria-expanded="false" aria-controls="assistant-panel">
+            Ask Indoor Assistant
+          </button>
+          <section id="assistant-panel" class="assistant-panel" aria-labelledby="assistant-title" hidden>
+            <header class="assistant-header">
+              <div>
+                <h2 id="assistant-title">VCET Indoor Assistant</h2>
+                <p>Ground-, first-, and second-floor directions</p>
+              </div>
+              <button id="assistant-close" class="assistant-close" type="button" aria-label="Close assistant">×</button>
+            </header>
+            <div id="assistant-messages" class="assistant-messages" role="log"
+                 aria-live="polite" aria-relevant="additions"></div>
+            <form id="assistant-form" class="assistant-form">
+              <input id="assistant-input" type="text" maxlength="1000" autocomplete="off"
+                     aria-label="Ask for indoor directions" placeholder="Where are you, and where do you need to go?" required>
+              <button type="submit">Send</button>
+            </form>
+          </section>
+        </aside>
+      </section>
+
+      <div class="indoor-floor-maps">
+      <section class="indoor-plan-panel" aria-labelledby="second-plan-title">
+        <div class="indoor-plan-heading">
+          <h2 id="second-plan-title">Second Floor Directions</h2>
+        </div>
+        <figure class="indoor-plan-figure">
+          <div class="indoor-plan-canvas">
+            <img id="indoor-map-image-second-floor" src="assets/vcet-second-floor-plan.jpeg"
+                 alt="User-supplied VCET second-floor plan showing classrooms, faculty rooms, laboratories, toilets, lift and stairs">
+            <svg id="indoor-route-overlay-second-floor" class="indoor-route-overlay"
+                 viewBox="0 0 1152 768" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <path id="indoor-route-halo-second-floor" class="indoor-route-halo"></path>
+              <path id="indoor-route-line-second-floor" class="indoor-route-line"></path>
+              <circle id="indoor-start-marker-second-floor" class="indoor-map-marker start-marker" r="13"></circle>
+              <circle id="indoor-destination-marker-second-floor" class="indoor-map-marker destination-marker" r="15"></circle>
+            </svg>
+          </div>
+        </figure>
+      </section>
+
+      <section class="indoor-plan-panel" aria-labelledby="first-plan-title">
+        <div class="indoor-plan-heading">
+          <h2 id="first-plan-title">First Floor Directions</h2>
+        </div>
+        <figure class="indoor-plan-figure">
+          <div class="indoor-plan-canvas first-floor-plan-canvas">
+            <img id="indoor-map-image-first-floor" src="assets/vcet-first-floor-library-edited.png"
+                 alt="User-supplied VCET Library Block first-floor plan">
+            <svg id="indoor-route-overlay-first-floor" class="indoor-route-overlay"
+                 viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <path id="indoor-route-halo-first-floor" class="indoor-route-halo"></path>
+              <path id="indoor-route-line-first-floor" class="indoor-route-line"></path>
+              <circle id="indoor-start-marker-first-floor" class="indoor-map-marker start-marker" r="13"></circle>
+              <circle id="indoor-destination-marker-first-floor" class="indoor-map-marker destination-marker" r="15"></circle>
+            </svg>
+          </div>
+        </figure>
+      </section>
+
+      <section class="indoor-plan-panel" aria-labelledby="ground-plan-title">
+        <div class="indoor-plan-heading">
+          <h2 id="ground-plan-title">Ground Floor Directions</h2>
+          <output id="indoor-map-distance" class="indoor-map-distance"
+                  aria-live="polite">Select a start and destination</output>
+        </div>
+        <figure class="indoor-plan-figure">
+          <div class="indoor-plan-canvas">
+            <img id="indoor-map-image" src="assets/vcet-ground-floor-map.png"
+                 alt="User-supplied VCET Academic Block ground-floor plan showing entrance, corridors, labs, halls, stairs, lift and central sports area">
+            <svg id="indoor-route-overlay" class="indoor-route-overlay" viewBox="35 75 845 510"
+                 preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <path id="indoor-route-halo" class="indoor-route-halo"></path>
+              <path id="indoor-route-line" class="indoor-route-line"></path>
+              <circle id="indoor-start-marker" class="indoor-map-marker start-marker" r="13"></circle>
+              <circle id="indoor-destination-marker" class="indoor-map-marker destination-marker" r="15"></circle>
+              <circle id="indoor-traveler-dot" class="indoor-traveler-dot" r="8"></circle>
+            </svg>
+          </div>
+          <figcaption>The moving dot shows route direction only; it does not track your location. Corridor connections still need on-site confirmation.</figcaption>
+        </figure>
+      </section>
+      </div>
+    </div>
+
+    <details class="indoor-missing-info">
+      <summary>Information still needed for reliable directions</summary>
+      <ul id="indoor-missing-list"></ul>
+    </details>
+  </main>
+
+  <script src="indoor-routing.js"></script>
+  <script src="indoor-navigation.js?v=three-floors-6"></script>
+  <script src="assistant.js"></script>
+</body>
+</html>

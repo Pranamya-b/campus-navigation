@@ -51,7 +51,12 @@ function renderResults(query = "") {
   const cards = [];
 
   for (const building of campusData.buildings || []) {
-    if ((activeFilter === "all" || activeFilter === "building") &&
+    const isCanteen = building.type === "canteen";
+    const matchesFilter = activeFilter === "all"
+      || (activeFilter === "building" && !isCanteen)
+      || (activeFilter === "canteen" && isCanteen);
+
+    if (matchesFilter &&
         (!normalizedQuery || searchableText(building).includes(normalizedQuery))) {
       const photo = building.image
         || (building.id === "CANTEEN"
@@ -61,34 +66,8 @@ function renderResults(query = "") {
         ["Building ID", building.id],
         ["Entrance", building.entranceNote],
         ["Hours", building.hours],
-        ["Status", building.verified ? "Verified" : "Sample / unverified"]
+        ["Status", building.status || "Open"]
       ], building.type === "canteen" ? "Canteen" : "Building", photo));
-    }
-  }
-
-  for (const room of campusData.rooms || []) {
-    if ((activeFilter === "all" || activeFilter === "room") &&
-        (!normalizedQuery || searchableText(room).includes(normalizedQuery))) {
-      cards.push(renderCard(room.name, [
-        ["Room", room.roomNumber],
-        ["Building", room.buildingId],
-        ["Floor", room.floorLabel],
-        ["Department", room.department],
-        ["Instructions", room.instructions],
-        ["Status", room.verified ? "Verified" : "Sample / unverified"]
-      ], "Room"));
-    }
-  }
-
-  for (const staffMember of campusData.staff || []) {
-    if ((activeFilter === "all" || activeFilter === "staff") &&
-        (!normalizedQuery || searchableText(staffMember).includes(normalizedQuery))) {
-      cards.push(renderCard(staffMember.name, [
-        ["Designation", staffMember.designation],
-        ["Department", staffMember.department],
-        ["Room", staffMember.roomId],
-        ["Status", staffMember.verified ? "Verified" : "Sample / unverified"]
-      ], "Staff", staffMember.image || "assets/staff.jpg"));
     }
   }
 
@@ -106,9 +85,10 @@ async function loadCampusData() {
 
     campusData = await response.json();
     dataStatus.textContent = "Campus data loaded.";
-    document.getElementById("building-count").textContent = `${campusData.buildings?.length || 0}+`;
-    document.getElementById("room-count").textContent = `${campusData.rooms?.length || 0}+`;
-    document.getElementById("staff-count").textContent = `${campusData.staff?.length || 0}+`;
+    const buildingCount = (campusData.buildings || [])
+      .filter((building) => building.type !== "canteen").length;
+    document.getElementById("building-count").textContent =
+      `${buildingCount}+`;
     renderResults();
   } catch (error) {
     dataStatus.textContent = "";
