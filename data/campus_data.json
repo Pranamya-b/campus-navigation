@@ -1,10 +1,11 @@
 {
  
+  "routes": [],
   "buildings": [
-    { "id": "A", "type": "building", "name": "Building 1", "image": "assets/building-1.jpeg", "entranceNote": "Building 1 entrance", "entranceLat": null, "entranceLng": null, "verified": false },
-    { "id": "B", "type": "building", "name": "Building 2", "image": "assets/building-2.jpeg", "entranceNote": "Building 2 entrance", "entranceLat": null, "entranceLng": null, "verified": false },
-    { "id": "C", "type": "building", "name": "Building 3", "image": "assets/building-3.png", "entranceNote": "Building 3 entrance", "entranceLat": null, "entranceLng": null, "verified": false },
-    { "id": "CANTEEN", "type": "canteen", "name": "Canteen", "image": "assets/canteen.jpg", "entranceNote": "Sample: open area behind Building 3", "entranceLat": null, "entranceLng": null, "hours": "Sample hours: 9:00 AM - 5:00 PM", "verified": false }
+    { "id": "A", "type": "building", "name": "Building 1 - Sudarshana", "image": "assets/building-1.jpeg", "entranceNote": "Building 1 - Sudarshana entrance", "entranceLat": null, "entranceLng": null, "hours": "9:00 AM - 5:00 PM", "status": "Open", "verified": false },
+    { "id": "B", "type": "building", "name": "Building 2 - Krishna Chethana", "image": "assets/building-2.jpeg", "entranceNote": "Building 2 - Krishna Chethana entrance", "entranceLat": null, "entranceLng": null, "hours": "9:00 AM - 5:00 PM", "status": "Open", "verified": false },
+    { "id": "C", "type": "building", "name": "Building 3 - Madhu Chaethana", "image": "assets/building-3.png", "entranceNote": "Building 3 - Madhu Chaethana entrance", "entranceLat": null, "entranceLng": null, "hours": "9:00 AM - 5:00 PM", "status": "Open", "verified": false },
+    { "id": "CANTEEN", "type": "canteen", "name": "Canteen", "image": "assets/canteen-campus.jpeg", "entranceNote": "Open area behind Building 3", "entranceLat": null, "entranceLng": null, "hours": "9:00 AM - 5:00 PM", "status": "Open", "verified": false }
   ],
   "rooms": [
     { "id": "A101", "buildingId": "A", "name": "Room A101", "roomNumber": "A101", "floorLabel": "Ground Floor", "department": "Computer Science", "instructions": "Sample: enter and turn left, second door on the right", "verified": false },

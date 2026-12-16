@@ -189,9 +189,7 @@ routeInfo.style.lineHeight = "1.6";
 routeInfo.style.display = "none";
 
 
-document.querySelector("main").appendChild(
-    routeInfo
-);
+document.querySelector(".route-controls").appendChild(routeInfo);
 
 
 /* ==========================================
@@ -777,6 +775,8 @@ function startLiveNavigation() {
 
     routeInfo.textContent =
         "Getting your current location...";
+
+    setTimeout(() => map.invalidateSize(), 50);
 
     liveWatchId = navigator.geolocation.watchPosition(
 

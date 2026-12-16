@@ -1,0 +1,99 @@
+{
+  "building": {
+    "id": "VCET_LIBRARY_BLOCK",
+    "name": "Library Block",
+    "college": "Vivekananda College of Engineering and Technology",
+    "floor": "First Floor",
+    "floorId": "first-floor",
+    "mapImage": "assets/vcet-first-floor-library-edited.png",
+    "mapGeometry": {
+      "imageWidth": 1536,
+      "imageHeight": 1024,
+      "viewBox": "0 0 1536 1024",
+      "coordinateBasis": "Approximate positions traced from the supplied first-floor plan; not surveyed or calibrated"
+    },
+    "source": "User-supplied First Floor - Library Block plan"
+  },
+  "locations": [
+    { "id": "F1_COR_TOP_LEFT", "name": "First-floor upper-left corridor", "type": "corridor", "floor": "First Floor", "mapPosition": [380, 330], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_TOP_MALE", "name": "Men's toilet corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [540, 330], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_TOP_STAIR", "name": "Upper staircase corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [770, 330], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_TOP_LIFT", "name": "Lift corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [845, 330], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_TOP_RIGHT", "name": "First-floor upper-right corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [1105, 330], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_LEFT_STUDY_A", "name": "Upper-left corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [380, 400], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_LEFT_STUDY_A_ENTRY", "name": "Study Area entrance junction", "type": "corridor", "floor": "First Floor", "mapPosition": [360, 420], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_LEFT_STUDY_B", "name": "Lower-left corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [380, 680], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_BOTTOM_LEFT", "name": "First-floor bottom-left corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [380, 820], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_BOTTOM_STAIR_UP", "name": "Next-floor staircase corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [600, 820], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_BOTTOM_MID", "name": "First-floor bottom corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [770, 820], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_BOTTOM_STAIR_DOWN", "name": "Down-staircase corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [870, 820], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_BOTTOM_RIGHT", "name": "First-floor bottom-right corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [1105, 820], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_RIGHT_LIBRARY", "name": "Main library-side corridor", "type": "corridor", "floor": "First Floor", "mapPosition": [1105, 535], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_RIGHT_LIBRARY_DOOR", "name": "Main library doorway corridor junction", "type": "corridor", "floor": "First Floor", "mapPosition": [1105, 725], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "F1_COR_FEMALE_ENTRY", "name": "Female toilet corridor access", "type": "corridor", "floor": "First Floor", "mapPosition": [380, 290], "mapPositionType": "corridor-waypoint", "status": "photo-confirmed" },
+    { "id": "FEMALE_TOILET_F1", "name": "Female Toilet", "type": "toilet", "floor": "First Floor", "mapPosition": [330, 290], "mapPositionType": "room-entrance", "status": "photo-confirmed", "exactPositionVerified": false },
+    { "id": "MALE_TOILET_F1", "name": "Male Toilet", "type": "toilet", "floor": "First Floor", "mapPosition": [540, 290], "mapPositionType": "room-entrance", "status": "photo-confirmed", "exactPositionVerified": false },
+    { "id": "STAIR_UP_F1", "name": "Stairs Up to Next Floor", "type": "staircase", "floor": "First Floor", "mapPosition": [770, 290], "mapPositionType": "landing-entrance", "status": "photo-confirmed", "exactPositionVerified": false, "relativePosition": "Upper section beside the lift; the next-floor plan is not included." },
+    { "id": "LIFT_F1", "name": "Lift - First Floor", "type": "lift", "floor": "First Floor", "mapPosition": [845, 290], "mapPositionType": "landing-entrance", "status": "photo-confirmed", "exactPositionVerified": false },
+    { "id": "EXIT_F1", "name": "College Exit (Back Side)", "type": "exit", "floor": "First Floor", "mapPosition": [1025, 190], "mapPositionType": "exit", "status": "unverified", "exactPositionVerified": false, "relativePosition": "Shown at the back side of the first-floor plan; its walkable corridor connection needs confirmation." },
+    { "id": "MAIN_LIBRARY_F1", "name": "Main Library", "type": "library", "floor": "First Floor", "mapPosition": [1155, 725], "mapPositionType": "room-entrance", "status": "photo-confirmed", "exactPositionVerified": false, "relativePosition": "Blue library block on the east side; destination is the entrance from the east-side corridor." },
+    { "id": "STUDY_AREA_F1", "name": "Study Area", "type": "study-area", "floor": "First Floor", "mapPosition": [330, 420], "mapPositionType": "room-entrance", "status": "photo-confirmed", "exactPositionVerified": false, "relativePosition": "One combined room on the left side, entered from the upper corridor doorway." },
+    { "id": "STAIR_NEXT_F1", "name": "Stairs to Next Floor", "type": "staircase", "floor": "First Floor", "mapPosition": [600, 780], "mapPositionType": "landing-entrance", "status": "photo-confirmed", "exactPositionVerified": false },
+    { "id": "STAIR_DOWN_F1", "name": "Stairs Down Floor", "type": "staircase", "floor": "First Floor", "mapPosition": [870, 780], "mapPositionType": "landing-entrance", "status": "photo-confirmed", "exactPositionVerified": false, "relativePosition": "The matching ground-floor staircase is not yet identified; cross-floor routing uses the lift." }
+  ],
+  "navigationGraph": {
+    "nodes": [
+      "F1_COR_TOP_LEFT", "F1_COR_TOP_MALE", "F1_COR_TOP_STAIR", "F1_COR_TOP_LIFT", "F1_COR_TOP_RIGHT",
+      "F1_COR_LEFT_STUDY_A", "F1_COR_LEFT_STUDY_A_ENTRY", "F1_COR_LEFT_STUDY_B", "F1_COR_BOTTOM_LEFT", "F1_COR_BOTTOM_STAIR_UP",
+      "F1_COR_BOTTOM_MID", "F1_COR_BOTTOM_STAIR_DOWN", "F1_COR_BOTTOM_RIGHT", "F1_COR_RIGHT_LIBRARY",
+      "F1_COR_RIGHT_LIBRARY_DOOR", "F1_COR_FEMALE_ENTRY",
+      "FEMALE_TOILET_F1", "MALE_TOILET_F1", "STAIR_UP_F1", "LIFT_F1", "EXIT_F1",
+      "MAIN_LIBRARY_F1", "STUDY_AREA_F1", "STAIR_NEXT_F1", "STAIR_DOWN_F1"
+    ],
+    "edges": [
+      { "from": "F1_COR_TOP_LEFT", "to": "F1_COR_TOP_MALE", "mapPath": [[380,330],[540,330]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the upper corridor past the toilet entrances." },
+      { "from": "F1_COR_TOP_MALE", "to": "F1_COR_TOP_STAIR", "mapPath": [[540,330],[770,330]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Continue along the upper corridor toward the stairs." },
+      { "from": "F1_COR_TOP_STAIR", "to": "F1_COR_TOP_LIFT", "mapPath": [[770,330],[845,330]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Continue along the upper corridor to the lift." },
+      { "from": "F1_COR_TOP_LIFT", "to": "F1_COR_TOP_RIGHT", "mapPath": [[845,330],[1105,330]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the upper corridor toward the right side." },
+      { "from": "F1_COR_TOP_RIGHT", "to": "F1_COR_RIGHT_LIBRARY", "mapPath": [[1105,330],[1105,535]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the corridor down the right side toward the library." },
+      { "from": "F1_COR_RIGHT_LIBRARY", "to": "F1_COR_RIGHT_LIBRARY_DOOR", "mapPath": [[1105,535],[1105,725]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Continue along the corridor to the blue Main Library entrance." },
+      { "from": "F1_COR_RIGHT_LIBRARY_DOOR", "to": "MAIN_LIBRARY_F1", "mapPath": [[1105,725],[1155,725]], "distanceMeters": null, "pathType": "room-access", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Enter the Main Library through its doorway from the east-side corridor." },
+      { "from": "F1_COR_RIGHT_LIBRARY_DOOR", "to": "F1_COR_BOTTOM_RIGHT", "mapPath": [[1105,725],[1105,820]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Continue down the right-side corridor." },
+      { "from": "F1_COR_BOTTOM_RIGHT", "to": "F1_COR_BOTTOM_STAIR_DOWN", "mapPath": [[1105,820],[870,820]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the lower corridor toward the stairs." },
+      { "from": "F1_COR_BOTTOM_STAIR_DOWN", "to": "F1_COR_BOTTOM_MID", "mapPath": [[870,820],[770,820]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Continue along the lower corridor." },
+      { "from": "F1_COR_BOTTOM_MID", "to": "F1_COR_BOTTOM_STAIR_UP", "mapPath": [[770,820],[600,820]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Continue along the lower corridor toward the stairs." },
+      { "from": "F1_COR_BOTTOM_STAIR_UP", "to": "F1_COR_BOTTOM_LEFT", "mapPath": [[600,820],[380,820]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the lower corridor toward the Study Area." },
+      { "from": "F1_COR_BOTTOM_LEFT", "to": "F1_COR_LEFT_STUDY_B", "mapPath": [[380,820],[380,680]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the corridor up the left side." },
+      { "from": "F1_COR_LEFT_STUDY_B", "to": "F1_COR_LEFT_STUDY_A", "mapPath": [[380,680],[380,400]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Continue up the corridor beside the Study Area." },
+      { "from": "F1_COR_LEFT_STUDY_A", "to": "F1_COR_TOP_LEFT", "mapPath": [[380,400],[380,330]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Continue to the upper-left corridor." },
+      { "from": "F1_COR_TOP_LEFT", "to": "F1_COR_FEMALE_ENTRY", "mapPath": [[380,330],[380,290]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the corridor to the female toilet entrance." },
+      { "from": "F1_COR_FEMALE_ENTRY", "to": "FEMALE_TOILET_F1", "mapPath": [[380,290],[330,290]], "distanceMeters": null, "pathType": "room-access", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "The female toilet is at this doorway." },
+      { "from": "F1_COR_TOP_MALE", "to": "MALE_TOILET_F1", "mapPath": [[540,330],[540,290]], "distanceMeters": null, "pathType": "room-access", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "The male toilet is at this doorway." },
+      { "from": "F1_COR_TOP_STAIR", "to": "STAIR_UP_F1", "mapPath": [[770,330],[770,290]], "distanceMeters": null, "pathType": "corridor-access", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "The stairs to the next floor are here." },
+      { "from": "F1_COR_TOP_LIFT", "to": "LIFT_F1", "mapPath": [[845,330],[845,290]], "distanceMeters": null, "pathType": "corridor-access", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "The lift is here." },
+      { "from": "F1_COR_TOP_LEFT", "to": "F1_COR_LEFT_STUDY_A_ENTRY", "mapPath": [[380,330],[380,400],[360,420]], "distanceMeters": null, "pathType": "corridor", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the left-side corridor to the Study Area entrance." },
+      { "from": "F1_COR_LEFT_STUDY_A_ENTRY", "to": "STUDY_AREA_F1", "mapPath": [[360,420],[330,420]], "distanceMeters": null, "pathType": "room-access", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Enter the Study Area through its upper-corridor doorway." },
+      { "from": "F1_COR_BOTTOM_STAIR_UP", "to": "STAIR_NEXT_F1", "mapPath": [[600,820],[600,780]], "distanceMeters": null, "pathType": "corridor-access", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the lower corridor to the stairs leading up to the next floor." },
+      { "from": "F1_COR_BOTTOM_STAIR_DOWN", "to": "STAIR_DOWN_F1", "mapPath": [[870,820],[870,780]], "distanceMeters": null, "pathType": "corridor-access", "accessible": null, "status": "photo-confirmed", "bidirectional": true, "instruction": "Follow the lower corridor to the stairs marked for going down." }
+    ],
+    "blockedAreas": [
+      { "id": "FEMALE_TOILET_F1", "bounds": [160, 130, 330, 290] },
+      { "id": "MALE_TOILET_F1", "bounds": [360, 130, 540, 290] },
+      { "id": "STAIR_UP_F1", "bounds": [545, 130, 795, 290] },
+      { "id": "LIFT_F1", "bounds": [795, 130, 885, 290] },
+      { "id": "STUDY_AREA_F1", "bounds": [160, 295, 330, 860] },
+      { "id": "MAIN_LIBRARY_F1", "bounds": [1155, 130, 1387, 870] },
+      { "id": "CENTRAL_OPEN_F1", "bounds": [425, 365, 1065, 700] },
+      { "id": "STAIR_NEXT_F1", "bounds": [490, 700, 700, 780] },
+      { "id": "STAIR_DOWN_F1", "bounds": [755, 700, 965, 780] }
+    ],
+    "distancesMeasured": false,
+    "routingAlgorithm": "Dijkstra"
+  },
+  "missingInformation": [
+    "Verify on site that the lift shown on the first-floor Library Block plan connects to the ground-floor lift.",
+    "The second-floor staircase is linked to the first-floor stairs-to-next-floor landing based on plan labels; confirm exact alignment on site.",
+    "The college exit shown on the plan has no confirmed corridor connection and is not currently routable.",
+    "Map drawings have no real-world scale; route distances are drawing-unit estimates."
+  ]
+}

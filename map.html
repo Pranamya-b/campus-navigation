@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Offline Campus Map | CampusGuide</title>
+  <title>Campus Layout | CampusGuide</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="campus-subpage">
@@ -13,42 +13,26 @@
     </a>
     <nav class="campus-nav" aria-label="Main navigation">
       <a href="explore.html">Categories</a>
-      <a class="active" href="map.html">Offline Map</a>
+      <a class="active" href="map.html">Campus Layout</a>
     </nav>
   </header>
   <main class="campus-subpage-main">
     <section class="subpage-hero">
       <div>
         <p class="subpage-eyebrow">CampusGuide · Offline reference</p>
-        <h1>Campus Map</h1>
-        <p>Browse the saved campus layout without loading the interactive map.</p>
+        <h1>Campus Layout</h1>
+        <p>View the numbered Vivekananda College campus layout.</p>
       </div>
       <a class="campus-action secondary" href="explore.html">← Back to Explore</a>
     </section>
     <section class="offline-map-panel">
       <div class="panel-heading">
-        <div><h2>Campus layout</h2><p>Diagram for orientation · Not to scale</p></div>
+        <div><h2>Vivekananda College Campus Layout</h2><p>Numbered location reference · Available without internet</p></div>
         <span class="offline-badge"><span></span> Available offline</span>
       </div>
       <div class="map-box">
-      <svg viewBox="0 0 600 400" class="campus-map" role="img"
-           aria-label="Sample campus diagram, not to scale">
-        <rect x="0" y="0" width="600" height="400" fill="#EAF2FF" stroke="#D5E1F2"/>
-
-        <rect x="60" y="70" width="170" height="110" rx="8" fill="#0D2B5E"/>
-        <text x="145" y="130" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="bold">Building 1 (A)</text>
-
-        <rect x="370" y="70" width="170" height="110" rx="8" fill="#0D2B5E"/>
-        <text x="455" y="130" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="bold">Building 2 (B)</text>
-
-        <rect x="215" y="240" width="170" height="110" rx="8" fill="#0D2B5E"/>
-        <text x="300" y="300" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="bold">Building 3 (C)</text>
-
-        <rect x="440" y="260" width="120" height="70" rx="8" fill="#C25E00"/>
-        <text x="500" y="302" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="bold">Canteen</text>
-
-        <text x="300" y="30" text-anchor="middle" fill="#455A7A" font-size="14">SAMPLE LAYOUT - NOT TO SCALE</text>
-      </svg>
+        <img class="campus-map" src="assets/campus-layout.jpeg"
+             alt="Vivekananda College of Engineering and Technology campus layout with numbered locations">
       </div>
       <div class="map-legend">
         <span><i class="legend-building"></i> Academic building</span>
@@ -56,5 +40,28 @@
       </div>
     </section>
   </main>
+  <aside class="ai-assistant" aria-label="Campus direction assistant">
+    <button id="assistant-toggle" class="assistant-toggle" type="button"
+            aria-expanded="false" aria-controls="assistant-panel">
+      Ask AI for directions
+    </button>
+    <section id="assistant-panel" class="assistant-panel" aria-labelledby="assistant-title" hidden>
+      <header class="assistant-header">
+        <div>
+          <h2 id="assistant-title">Campus Assistant</h2>
+          <p>Ask for directions around campus</p>
+        </div>
+        <button id="assistant-close" class="assistant-close" type="button" aria-label="Close assistant">×</button>
+      </header>
+      <div id="assistant-messages" class="assistant-messages" role="log"
+           aria-live="polite" aria-relevant="additions"></div>
+      <form id="assistant-form" class="assistant-form">
+        <input id="assistant-input" type="text" maxlength="1000" autocomplete="off"
+               aria-label="Ask for directions" placeholder="Where are you, and where do you want to go?" required>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </aside>
+  <script src="assistant.js"></script>
 </body>
 </html>
